@@ -1,0 +1,10 @@
+data/
+output*/
+*.pth
+*.pt
+*.zip
+*.docx
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.env
